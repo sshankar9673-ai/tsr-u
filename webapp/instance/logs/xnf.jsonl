@@ -1,0 +1,5 @@
+{"ts": "2026-12-28T16:52:42.191Z", "level": "info", "logger": "gaurav.structured", "event": "worker.started", "worker": "embedded-localhost-20152-86e33b", "capacity": 50, "backend": "sqlite"}
+{"ts": "2026-12-28T16:53:34.950Z", "level": "info", "logger": "gaurav.structured", "event": "worker.started", "worker": "embedded-localhost-20497-ac6ee0", "capacity": 50, "backend": "sqlite"}
+{"ts": "2026-12-28T16:58:42.186Z", "level": "info", "logger": "gaurav.structured", "event": "worker.started", "worker": "embedded-localhost-23758-b2e19a", "capacity": 50, "backend": "sqlite"}
+{"ts": "2026-12-28T17:14:02.827Z", "level": "info", "logger": "gaurav.structured", "event": "worker.started", "worker": "embedded-localhost-9473-86ce2a", "capacity": 50, "backend": "sqlite"}
+{"ts": "2026-12-29T06:14:27.969Z", "level": "info", "logger": "gaurav.structured", "event": "worker.started", "worker": "embedded-localhost-21157-0e33c6", "capacity": 50, "backend": "sqlite"}
